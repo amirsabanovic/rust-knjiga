@@ -1,4 +1,13 @@
-## Appendix A: Keywords
+## Dodatak A: Ključne riječi
+
+U nastavku je lista koja sadrži ključne riječi koje su za sada i ubuduće
+rezervisane za upotrebu u Rustu. Kao takve, one ne mogu služiti kao
+identifikatori (osim kao sirovi identifikatori, kao što ćemo vidjeti u
+odjelku o [Sirovim identifikatorima][raw-identifiers]). Identifikatori su nazivi
+funkcija, varijabli, parametara, polja u strukturama, modula, _crateova_ (gajbi),
+konstanti, makroa, statičkih vrijednosti, atributa, tipova, _traitova_ (osobina),
+ili _lifetimeova_.
+
 
 The following list contains keywords that are reserved for current or future
 use by the Rust language. As such, they cannot be used as identifiers (except
@@ -9,8 +18,10 @@ macros, static values, attributes, types, traits, or lifetimes.
 
 [raw-identifiers]: #raw-identifiers
 
-### Keywords Currently in Use
+### Ključne riječi trenutno u upotrebi
 
+U nastavku (#TODO#) je lista ključnih riječi trenutno u upotrebi, zajedno s
+opisima njihovih funkcionalnosti.
 The following is a list of keywords currently in use, with their functionality
 described.
 
