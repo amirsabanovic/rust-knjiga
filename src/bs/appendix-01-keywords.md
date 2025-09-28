@@ -3,43 +3,32 @@
 U nastavku je lista koja sadrži ključne riječi koje su za sada i ubuduće
 rezervisane za upotrebu u Rustu. Kao takve, one ne mogu služiti kao
 identifikatori (osim kao sirovi identifikatori, kao što ćemo vidjeti u
-odjeljku o [Sirovim identifikatorima][raw-identifiers]). Identifikatori su nazivi
+odjeljku o #TODO# [Sirovim identifikatorima][raw-identifiers]). Identifikatori su nazivi
 funkcija, varijabli, parametara, polja u strukturama, modula, _crateova_ (gajbi),
 konstanti, makroa, statičkih vrijednosti, atributa, tipova, _traitova_ (osobina),
 ili _lifetimeova_.
-
-The following list contains keywords that are reserved for current or future
-use by the Rust language. As such, they cannot be used as identifiers (except
-as raw identifiers as we’ll discuss in the “[Raw
-Identifiers][raw-identifiers]<!-- ignore -->” section). Identifiers are names
-of functions, variables, parameters, struct fields, modules, crates, constants,
-macros, static values, attributes, types, traits, or lifetimes.
 
 [raw-identifiers]: #raw-identifiers
 
 ### Ključne riječi trenutno u upotrebi
 
-U nastavku (#TODO#) je lista ključnih riječi trenutno u upotrebi, zajedno s
-opisima njihovih funkcionalnosti.
-The following is a list of keywords currently in use, with their functionality
-described.
+Ovo je lista ključnih riječi trenutno u upotrebi, uz objašnjenje o funkcijama koje vrše.
 
-- `as` - perform primitive casting, disambiguate the specific trait containing
-  an item, or rename items in `use` statements
-- `async` - return a `Future` instead of blocking the current thread
-- `await` - suspend execution until the result of a `Future` is ready
-- `break` - exit a loop immediately
-- `const` - define constant items or constant raw pointers
-- `continue` - continue to the next loop iteration
+- `as` - vrši primitivnu konverziju tipa, razjašnjava specifični _trait_ containing
+  an item, ili preimenuje stavke u `use` izjavama
+- `async` - vraća `Future` umjesto da blokira trenutni _thread_
+- `await` - obustavlja izvršenje programa sve dok rezultat unutar `Future` nije spreman
+- `break` - izlazi iz petlje po kratkom postupku
+- `const` - definiše konstantu ili konstantni sirovi pokazivač
+- `continue` - prelazi na sljedeću iteraciju petlje
 - `crate` - in a module path, refers to the crate root
 - `dyn` - dynamic dispatch to a trait object
 - `else` - fallback for `if` and `if let` control flow constructs
-- `enum` - define an enumeration
-- `extern` - link an external function or variable
-- `false` - Boolean false literal
-- `fn` - define a function or the function pointer type
-- `for` - loop over items from an iterator, implement a trait, or specify a
-  higher-ranked lifetime
+- `enum` - definiše enumeraciju
+- `extern` - uvezuje eksternu funkciju ili varijablu
+- `false` - literal bool tipa za vrijednost _false_
+- `fn` - definiše funkciju ili tip pokazivača na funkciju
+- `for` - iteriše kroz stavke iteratora, implementira _trait_, ili specificira #TODO# _lifetime_ višeg ranga
 - `if` - branch based on the result of a conditional expression
 - `impl` - implement inherent or trait functionality
 - `in` - part of `for` loop syntax
