@@ -1,4 +1,4 @@
-# Dodatak
+# Appendix
 
-Naredni odjelci sadrže referentni materijal koji ti može poslužiti na putu
-ka savladavanju Rusta.
+The following sections contain reference material you may find useful in your
+Rust journey.
